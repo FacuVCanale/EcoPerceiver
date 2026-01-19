@@ -165,3 +165,6 @@ experiments/runs
 experiments/data
 experiments/tensorboard
 **.pth
+
+data/
+runs/
